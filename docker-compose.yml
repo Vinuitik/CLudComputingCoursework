@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  yolov11-service:
+    build: ./yolov11-service
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_PATH=yolo11n.pt
+    restart: unless-stopped
